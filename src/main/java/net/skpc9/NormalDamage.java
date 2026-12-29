@@ -1,16 +1,13 @@
 package net.skpc9;
 
-import net.fabricmc.api.ModInitializer;
-
 import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
-public class NormalDamage implements ModInitializer {
+import com.mojang.logging.LogUtils;
 
-    public static final Logger LOGGER = LoggerFactory.getLogger("normaldamage");
+import net.neoforged.fml.common.Mod;
 
-	@Override
-	public void onInitialize() {
-		//LOGGER.info("");
-	}
+@Mod(NormalDamage.MODID)
+public class NormalDamage {
+	public static final String MODID = "normaldamage";
+	public static final Logger LOGGER = LogUtils.getLogger();
 }
